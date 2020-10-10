@@ -7,6 +7,8 @@ Brief Introduction:
 
 #Table of Contents
 
+[Table Of Contents](https://github.com/diegofalconc/IT115-wiki-assignment/wiki/TOC)
+
 [Stephen's Page](https://github.com/diegofalconc/IT115-wiki-assignment/wiki/Stephen-Grose---404-Not-Found)
 
 [Diego's Page (Topic Unsecure Internet Connections)](https://github.com/diegofalconc/IT115-wiki-assignment/wiki/Diego-Falcon-Section-Unsecured-Internet-Connections-as-a-breach-vulnerability)
