@@ -2,3 +2,4 @@
 ### Below is links to each persons wiki page
 [Unsecured Internet Connections(Diego Falcon)](https://github.com/diegofalconc/IT115-wiki-assignment/wiki/Diego-Falcon-Section-Unsecured-Internet-Connections-as-a-breach-vulnerability)
 
+[Common ways your information can be compromised(Alexander Baker)](https://github.com/diegofalconc/IT115-wiki-assignment/wiki/Alexanders-Page-(Common-ways-your-information-can-be-compromised))
