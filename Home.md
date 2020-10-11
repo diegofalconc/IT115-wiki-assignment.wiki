@@ -12,3 +12,5 @@ Brief Introduction:
 [Stephen's Page](https://github.com/diegofalconc/IT115-wiki-assignment/wiki/Stephen-Grose---404-Not-Found)
 
 [Diego's Page (Topic Unsecure Internet Connections)](https://github.com/diegofalconc/IT115-wiki-assignment/wiki/Diego-Falcon-Section-Unsecured-Internet-Connections-as-a-breach-vulnerability)
+
+[Alexanders Page(common ways your information is compromised)](https://github.com/diegofalconc/IT115-wiki-assignment/wiki/Alexanders-Page-(Common-ways-your-information-can-be-compromised))
