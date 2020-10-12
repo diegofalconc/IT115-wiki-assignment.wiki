@@ -4,3 +4,4 @@
 
 [Common ways your information can be compromised(Alexander Baker)](https://github.com/diegofalconc/IT115-wiki-assignment/wiki/Alexanders-Page-(Common-ways-your-information-can-be-compromised))
 
+[404 Not Found(Stephen Grose)](https://github.com/diegofalconc/IT115-wiki-assignment/wiki/Stephen-Grose---404-Not-Found)
