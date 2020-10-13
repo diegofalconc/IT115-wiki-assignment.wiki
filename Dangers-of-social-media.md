@@ -15,5 +15,5 @@ These aren't the only dangers of social media, but they're a few simple ones to 
 
 Resources
 
-_1. 5 Threats To Your Security When Using Social Media (https://www.adweek.com/digital/5-social-media-threats/)
-_2. 11 social media threats and scams to watch out for (https://uk.norton.com/internetsecurity-online-scams-11-social-media-threats-and-scams-to-watch-out-for.html)
+_1. 5 Threats To Your Security When Using Social Media (https://www.adweek.com/digital/5-social-media-threats/)_
+_2. 11 social media threats and scams to watch out for (https://uk.norton.com/internetsecurity-online-scams-11-social-media-threats-and-scams-to-watch-out-for.html)_
