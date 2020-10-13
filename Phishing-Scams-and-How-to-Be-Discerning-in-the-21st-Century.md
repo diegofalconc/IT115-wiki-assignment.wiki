@@ -38,4 +38,16 @@ Smishing is a growing field for scammers to try to con individuals out of their 
 These are the dreaded robo-calls. Hopefully most people know not to interact with a prerecorded message calling out of the blue, but these calls have become more sophisticated and prey on fear half the time. The new avenue that robo-calls are using is spoofing the same area code and maybe even the pre-fix of your phone number to make you think it is a call that comes from the same geographic location where your phone number is registered. 
 Do not believe any recording that says you are in danger of criminal charges or financial ruin. Especially if it is a recording. If you are truly being bill collected, a human being will leave you a message. 
 
+## How to Protect Yourself
+Now that you know what phishing can entail, you are the best protection against phishing by being aware of how the scam works. There are also some great first lines of defense that are built into our devices: firewalls, spam filters, and web-browsers that keep a list of malicious websites and block them if you try to navigate to them. Unfortunately, phishing scams adapt and evolve, and until a new scan arises, all the filters in the world cannot catch them until they are updated with that information. It rests on each individual person to ensure they are a discerning technology user in the 21st century. 
 
+In summary, be vary wary of unsolicited messages, especially with hyperlinks and attachments, as well as out-of-character emails from people you might know. If you receive an odd email from someone you know, or an organization you are familiar with, contact them via an alternate method to verify if they sent the message or not. 
+
+Keep up-to-date with phishing scams and report anything suspicious to [phishing.org](https://www.phishing.org/). 
+
+
+***
+
+Resources
+1 Phishing.org (https://www.phishing.org/)
+2 Internet Security 101 article (https://economictimes.indiatimes.com/tech/internet/internet-security-101-six-ways-hackers-can-attack-you-and-how-to-stay-safe/articleshow/61342742.cms)
