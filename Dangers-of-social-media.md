@@ -1,4 +1,5 @@
-##[**HOME**](/diegofalconc/IT115-wiki-assignment/wiki/home)
+## [**HOME**](/diegofalconc/IT115-wiki-assignment/wiki/home)
+## [**TOC**](/diegofalconc/IT115-wiki-assignment/wiki/toc)
 
 ### In 2019 internet user spent an average of 2 hours and 22 minutes a day on social media.  With the amount of time spent on these services we should be aware of the different threats we open ourselves up to each time we open that app.
 
@@ -14,5 +15,5 @@ These aren't the only dangers of social media, but they're a few simple ones to 
 
 Resources
 
-1. 5 Threats To Your Security When Using Social Media (https://www.adweek.com/digital/5-social-media-threats/)
-2. 11 social media threats and scams to watch out for (https://uk.norton.com/internetsecurity-online-scams-11-social-media-threats-and-scams-to-watch-out-for.html)
+_1. 5 Threats To Your Security When Using Social Media (https://www.adweek.com/digital/5-social-media-threats/)
+_2. 11 social media threats and scams to watch out for (https://uk.norton.com/internetsecurity-online-scams-11-social-media-threats-and-scams-to-watch-out-for.html)
