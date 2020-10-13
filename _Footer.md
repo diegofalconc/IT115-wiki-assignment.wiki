@@ -1,1 +1,1 @@
-|________________ Return [**HOME**](/diegofalconc/IT115-wiki-assignment/wiki/home)   _____________________________________     Go to [**Table of Contents**](/diegofalconc/IT115-wiki-assignment/wiki/toc)
+|________________ Return [**HOME**](/diegofalconc/IT115-wiki-assignment/wiki/home) ________________| |________________ Go to [**Table of Contents**](/diegofalconc/IT115-wiki-assignment/wiki/toc)________________|
