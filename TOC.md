@@ -4,4 +4,4 @@
 
 [Common ways your information can be compromised(Alexander Baker)](https://github.com/diegofalconc/IT115-wiki-assignment/wiki/Alexanders-Page-(Common-ways-your-information-can-be-compromised))
 
-[Phishing Scams and How to be Discerning in the 21st Century](/Phishing-Scams-and-How-to-Be-Discerning-in-the-21st-Century)
+[Phishing Scams and How to be Discerning in the 21st Century](/diegofalconc/IT115-wiki-assignment/wiki/Phishing-Scams-and-How-to-Be-Discerning-in-the-21st-Century)
