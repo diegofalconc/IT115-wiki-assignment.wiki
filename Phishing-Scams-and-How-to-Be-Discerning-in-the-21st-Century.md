@@ -48,6 +48,6 @@ Keep up-to-date with phishing scams and report anything suspicious to [phishing.
 
 ***
 
-<p>Resources</p>
-<p>1 Phishing.org ([https://www.phishing.org/](https://www.phishing.org/))</p>
-<p>2 Internet Security 101 article ([https://economictimes.indiatimes.com/tech/internet/internet-security-101-six-ways-hackers-can-attack-you-and-how-to-stay-safe/articleshow/61342742.cms](https://economictimes.indiatimes.com/tech/internet/internet-security-101-six-ways-hackers-can-attack-you-and-how-to-stay-safe/articleshow/61342742.cms))</p>
+Resources
+1 Phishing.org ([https://www.phishing.org/](https://www.phishing.org/))
+2 Internet Security 101 article ([https://economictimes.indiatimes.com/tech/internet/internet-security-101-six-ways-hackers-can-attack-you-and-how-to-stay-safe/articleshow/61342742.cms](https://economictimes.indiatimes.com/tech/internet/internet-security-101-six-ways-hackers-can-attack-you-and-how-to-stay-safe/articleshow/61342742.cms))
