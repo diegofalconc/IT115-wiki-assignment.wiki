@@ -1,4 +1,4 @@
-     In 2019 internet user spent an average of 2 hours and 22 minutes a day on social media.  With the amount of time spent on these services we should be aware of the different threats we open ourselves up to each time we open that app.
+In 2019 internet user spent an average of 2 hours and 22 minutes a day on social media.  With the amount of time spent on these services we should be aware of the different threats we open ourselves up to each time we open that app.
 
 Quizzes and image apps - It seems almost everyday someone on your network shares a quiz or image app so we can discover which Melrose place character you smell the most like.  Before using these services be aware that most of these apps have disclaimers saying that they will share your information with whomever they please.  Things like your friends, your personal information, interests, pages you follow, and political affiliation can now be easily accessed by any company sponsoring these quizzes.
 
