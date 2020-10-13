@@ -1,4 +1,4 @@
-### [**HOME**](/diegofalconc/IT115-wiki-assignment/wiki/home)
+### [**Home**](/diegofalconc/IT115-wiki-assignment/wiki/home)
 ### [**Table of Contents**](/diegofalconc/IT115-wiki-assignment/wiki/toc)
 
 ***
