@@ -1,10 +1,10 @@
 Welcome to the IT115-wiki-assignment wiki!
 
-#Ways Our Online Data Can Be Compromised, And How To Minimize The Damage
+# Ways Our Online Data Can Be Compromised, And How To Minimize The Damage
 
 Brief Introduction:
 * On these wikis we are going to talk about several situations that lead to data breach in both personal and industry situations. After analysing the problems,we will also talk about good practices that decreases vulnerability and long-term problems. 
 
-#Table of Contents
+# Table of Contents
 
 [Table Of Contents](https://github.com/diegofalconc/IT115-wiki-assignment/wiki/TOC)
